@@ -4,6 +4,7 @@ using UnityEngine;
 
 public class playerController : MonoBehaviour
 {
+    public int Health = 3;
     /* make a private rigidbody variable to use the 
     components of rigidbody throughout the code */
     Rigidbody playerRB;
